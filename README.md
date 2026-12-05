@@ -1,4 +1,8 @@
-## Hi there 👋
+# Привіт, я `rbhbkk jufhtyrj` 👋
+*(Так, одного разу я забув перемкнути розкладку з української на англійську і вирішив так і залишити. Читається як Кирило Огаренко).*
+
+Ласкаво прошу до мого профілю на GitHub! Пишу код, ламаю код, а іноді навіть лагоджу його.
+
 
 <!--
 **rbhbkk-jufhtyrj/rbhbkk-jufhtyrj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
